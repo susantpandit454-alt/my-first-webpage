@@ -1,0 +1,17 @@
+body{
+    background-color: lightblue;
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 40px;
+    padding: 20px;
+    border: 20px solid steelblue;
+}
+
+h1 {
+ color: steelblue;
+}
+
+p {
+    color: gray;
+    font-size: 18px;
+}
